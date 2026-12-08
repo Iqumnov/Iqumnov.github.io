@@ -2,31 +2,31 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://iqumnov.com/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://iqumnov.com/terminal.txt</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://iqumnov.com/blog/pqc-lattice-formal-verification.md</loc>
-    <lastmod>2026-10-28</lastmod>
+    <loc>https://iqumnov.com/blog/hybrid-rag-eval-gates.md</loc>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://iqumnov.com/blog/quantum-intermediate-representation-reversing.md</loc>
-    <lastmod>2026-09-12</lastmod>
+    <loc>https://iqumnov.com/blog/sqlite-authorizer-sql-guardrails.md</loc>
+    <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://iqumnov.com/blog/ebpf-kernel-cryptographic-invariants.md</loc>
-    <lastmod>2026-08-04</lastmod>
+    <loc>https://iqumnov.com/blog/clickhouse-dedup-mdm-sinks.md</loc>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

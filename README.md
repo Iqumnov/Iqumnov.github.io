@@ -1,6 +1,6 @@
 # Matvei Igumnov // Personal Website
 
-> Quantum Security, Cryptographic Engineering, and Low-Level Systems Defense.
+> Data, Backend & Applied AI Engineering.
 
 * **Live Web Edition**: [https://iqumnov.com](https://iqumnov.com)
 * **Plaintext Terminal Edition**: `curl -sL https://iqumnov.com` (or `https://iqumnov.com/terminal.txt`)
@@ -26,4 +26,3 @@ npx serve .
 ---
 
 © 2026 Matvei Igumnov
-

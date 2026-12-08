@@ -11,7 +11,7 @@ export default {
       url.pathname === '/terminal.txt' ||
       url.pathname === '/raw';
 
-    // 1. Direct blog post fetch for terminal/curl clients: e.g. /blog/pqc-lattice-formal-verification(.md)
+    // 1. Direct blog post fetch for terminal/curl clients: e.g. /blog/sqlite-authorizer-sql-guardrails(.md)
     if (url.pathname.startsWith('/blog/')) {
       const slug = url.pathname.replace(/^\/blog\//, '').replace(/\.(md|txt)$/, '');
       if (slug && isTerminalClient) {

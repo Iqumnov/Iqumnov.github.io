@@ -1,19 +1,19 @@
 ================================================================================
- Matvei Igumnov // Quantum Security & Systems Defense
+ Matvei Igumnov // Data, Backend & Applied AI Engineering
  Web: https://iqumnov.com | Email: matvei@iqumnov.com
 ================================================================================
 
 ⌍ Overview ⌎
-Quantum Security, Cryptographic Engineering, and Low-Level Systems Defense.
-Developing static verification tooling, kernel-level telemetry, and post-quantum
-cryptographic (PQC) architectures.
+Data, Backend & Applied AI Engineering. Building order-to-cash ETL warehouses
+(PostgreSQL / ClickHouse), Python/FastAPI backend services, governed SQL/RAG
+gateways with MCP tool calling, and automated financial reporting.
 
-• Education: B.S. in Information Security (2023–2027)
-• Co-founder & curator at Our Dynasty Art (https://ourdynasty.art) — gallery & collection spanning five generations of family artists.
+• Experience: 2+ yrs at MADI grupp (Oct 2024 – Nov 2026) — Junior Developer & Data Analyst -> Software / Data Automation Engineer.
+• Education: B.S. in Information Security (2023–2027), Moscow Polytechnic University.
+• Co-founder & curator at Our Dynasty Art — family art archive & collection spanning five generations.
 
 ⌍ Network & Socials ⌎
 • GitHub    : https://github.com/Iqumnov
-• ORCID     : https://orcid.org/0009-0001-7924-1522
 • Telegram  : https://t.me/iqumnov
 • Discord   : https://discord.com/users/1515738859910987959
 • LinkedIn  : https://www.linkedin.com/in/iqumnov
@@ -22,58 +22,51 @@ cryptographic (PQC) architectures.
 • Email     : mailto:matvei@iqumnov.com
 
 ⌍ Core Initiatives ⌎
-[01] PQCanary
-     Enterprise post-quantum cryptographic (PQC) discovery and remediation platform: CBOM compliance generation (NIST FIPS 203/204/205), Z3 SMT formal verification of constant-time lattice polynomial reduction bounds (KyberSlash side-channel prevention), and automated AST modernization (DOI: 10.5281/zenodo.24527917).
-     Stack:  Rust, Solid.js, WebAssembly, Z3 SMT Solver, liboqs, Qiskit
-     Links:  https://github.com/Iqumnov/PQCanary • https://pqcanary.iqumnov.com
+[01] Commercial DWH
+     Order-to-cash ETL pipeline & analytical warehouse: TAX-ID entity resolution (18 -> 8 golden customers), SCD Type 2 effective-dated SKU unit costs, live CBR XML FX sync, ClickHouse ReplacingMergeTree + uniqExactState marts, 6 SQL reconciliation checks (< 0.01 RUB drift), 5-tab formula Excel reports (openpyxl), CSV quarantine & idempotent webhook DLQ replay.
+     Stack:  Python, SQL, PostgreSQL, ClickHouse, FastAPI, httpx, openpyxl, Pandas, Metabase, Prometheus, Docker
+     Links:  https://github.com/Iqumnov/Commercial-DWH • https://commercial-dwh.iqumnov.com
 
-[02] QIR Reversing
-     LLVM Quantum Intermediate Representation (QIR) reverse engineering & formal verification suite: algebraic commutation deobfuscator (involution collapse & Lie rotation consolidation), 2^N Hilbert space unitary process fidelity verification (F=1.0) with Lean 4 proofs, and native Rizin/Cutter plugins (DOI: 10.5281/zenodo.24528097).
-     Stack:  Rust (#![deny(unsafe_code)]), LLVM QIR, Lean 4, WebAssembly, Rizin C-ABI, Cutter (PySide), OpenQASM 3.0, MCP
-     Links:  https://github.com/Iqumnov/Qir-Reversing • https://qir-reversing.iqumnov.com
+[02] QueryGate
+     Governed read-only SQL sandbox, hybrid RAG (BM25 + TF-IDF / pgvector RRF) & MCP JSON-RPC 2.0 gateway over Commercial DWH marts and corporate SOPs: 3-role RBAC, static CTE/relation allowlist + sqlite3.set_authorizer, PII redaction before cache/logs/LLM, Redis/KV rate limits, local Ollama / Workers AI adapters & 20/20 golden eval suite.
+     Stack:  Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), TypeScript, Docker, pytest
+     Links:  https://github.com/Iqumnov/QueryGate • https://querygate.iqumnov.com
 
-[03] TurtleShell
-     Multi-tenant process isolation, side-channel defense & hardware benchmarking platform for shared quantum clouds: 4-contour physical mitigation (spectral QPU partitioning, compiler bytecode audit, QuTiP-verified laser cooling, telemetric SPC), QIB benchmark suite, and browser-native simulation engine (DOI: 10.5281/zenodo.24528037).
-     Stack:  Python, FastAPI, QuTiP, Qiskit, TypeScript, React, Vite, NetworkX, Scikit-learn
-     Links:  https://github.com/Iqumnov/TurtleShell • https://turtleshell.iqumnov.com
+[03] Artwork Cropper & Lightroom Suite
+     Client-side perspective scanner & 8-channel color grading web app: OpenCV.js contour detection, pure Canvas 3x3 homography warp, 3x mobile zoom loupe, live RGB/Luma histograms, tone curves, HSL color mixer, and 30-step undo/redo history.
+     Stack:  TypeScript, React 18, Vite, Tailwind CSS, HTML5 Canvas, WebGL, OpenCV.js
+     Links:  https://github.com/Iqumnov/artwork-cropper
 
 ⌍ Technical Skills ⌎
-┌── Languages ───────────► Rust • Python • C/C++ • Java • C# • SQL (Postgres) • OpenQASM
-├── Security & Backend ──► Spring Boot • Spring Security • Quarkus • Bouncy Castle (JCA/PQC) • Keycloak • gRPC
-├── Quantum & Formal ────► Qiskit • PennyLane • ETSI GS QKD 014 • Lean 4 • Z3 SMT
-├── Crypto & Compliance ─► liboqs • NIST PQC (FIPS 203/204/205) • PKI / X.509 • PKCS#11 • eBPF • OpenTelemetry • DORA / NIS2
-├── Infra & Cloud ───────► Linux (RHEL/Debian) • Git • Docker • Kubernetes • AWS
-└── Spoken Languages ────► English (Advanced) • French (Learning) • Russian (Native)
+┌── Languages ───────────► Python • SQL (PostgreSQL, ClickHouse) • TypeScript • Bash • C/C++ • Rust • Go
+├── Data & Backend ──────► FastAPI • REST API • ETL / ELT & MDM • SCD Type 2 • openpyxl • Metabase • MCP (JSON-RPC 2.0)
+├── Applied AI & ML ─────► Hybrid RAG (BM25 + Vector RRF) • LLM Multi-Agent Evals • Scikit-learn • Pandas • NumPy • Neo4j
+├── Infra & Cloud ───────► Linux (RHEL/Debian) • Docker / Compose • Git • GitHub Actions • pytest • Redis • Prometheus & Grafana
+└── Spoken Languages ────► English — C2 (Proficient / Advanced, EF SET 83/100) • Russian (Native) • French (A1/A2)
 
 ⌍ Validation & Milestones ⌎
-• eLearnSecurity Certified Web Penetration Tester (eWPT v1.0) | ID: 8017284
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/eWPT_v1.0_Matvei_Igumnov.pdf
-• IBM Qiskit Quantum Excellence Awards | 2026, 2021, 2020
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/IBM_Quantum_Excellence_2026.pdf
+• EF SET English Certificate — 83/100 (C2 Proficient / Advanced)
+  https://cert.efset.org/q37Fn3
+• Neo4j Certified Professional — Neo4j GraphAcademy | ID: 02e29261-cabf-480c-9994-fd6c424819c0
+  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/Neo4j_Certified_Professional_Certificate%20_GraphAcademy.pdf
 • Lomonosov MSU Case-Championship Winner | Medical Analytical Platform
   https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/MSU_Winner_Matvei_Igumnov_Team_1.pdf
-• Womanium Global Quantum Computing Program | Hardware Certificate (MIT, IBM, Princeton)
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/Womanium_Quantum_2022_Matvei_Igumnov.pdf
-• QHack Coding Challenges Certificate | PennyLane / Xanadu
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/QHack_Coding_Challenge_Matvei_Igumnov.pdf
-• QWorld QSilver Diploma | Complex Numbers & Shor's Algorithm | No: QSilver2-50
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/QSilver2021_Matvei_Igumnov.pdf
 
-⌍ Blog ⌎
-[01] SMT verification notes for ML-KEM polynomial reduction
-     Date:  2026-10-28
-     Web:   https://iqumnov.com/#pqc-lattice-formal-verification
-     Read:  curl -sSL https://iqumnov.com/blog/pqc-lattice-formal-verification.md
+⌍ Engineering Notes ⌎
+[01] Hybrid RAG (BM25 + RRF) and deterministic eval gates for internal tools
+     Date:  2026-12-06
+     Web:   https://iqumnov.com/#hybrid-rag-eval-gates
+     Read:  curl -sSL https://iqumnov.com/blog/hybrid-rag-eval-gates.md
 
-[02] Deobfuscating Quantum Intermediate Representation (QIR)
-     Date:  2026-09-12
-     Web:   https://iqumnov.com/#quantum-intermediate-representation-reversing
-     Read:  curl -sSL https://iqumnov.com/blog/quantum-intermediate-representation-reversing.md
+[02] Defense-in-depth SQL guardrails: static CTE parsing + sqlite3.set_authorizer
+     Date:  2026-11-29
+     Web:   https://iqumnov.com/#sqlite-authorizer-sql-guardrails
+     Read:  curl -sSL https://iqumnov.com/blog/sqlite-authorizer-sql-guardrails.md
 
-[03] Tracking crypto invariants with eBPF
-     Date:  2026-08-04
-     Web:   https://iqumnov.com/#ebpf-kernel-cryptographic-invariants
-     Read:  curl -sSL https://iqumnov.com/blog/ebpf-kernel-cryptographic-invariants.md
+[03] Preventing double-counting in ClickHouse ReplacingMergeTree and TAX-ID MDM
+     Date:  2026-11-18
+     Web:   https://iqumnov.com/#clickhouse-dedup-mdm-sinks
+     Read:  curl -sSL https://iqumnov.com/blog/clickhouse-dedup-mdm-sinks.md
 
 ================================================================================
  (c) 2026 Matvei Igumnov • Terminal Edition • https://iqumnov.com

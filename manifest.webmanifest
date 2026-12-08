@@ -1,11 +1,11 @@
 {
-  "name": "Matvei Igumnov // Quantum Security & Systems Defense",
+  "name": "Matvei Igumnov // Data, Backend & AI Engineering",
   "short_name": "Igumnov",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#000000",
-  "description": "Quantum Security, Cryptographic Engineering, and Low-Level Systems Defense. Developing static verification tooling, kernel-level telemetry, and post-quantum cryptographic (PQC) architectures.",
+  "description": "Matvei Igumnov — Data, Backend & Applied AI Engineering. Building order-to-cash ETL pipelines, SQL warehouses (PostgreSQL / ClickHouse), Python/FastAPI services, and governed RAG/MCP tools.",
   "icons": [
     {
       "src": "img/pfp.webp",
@@ -14,4 +14,3 @@
     }
   ]
 }
-

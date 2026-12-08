@@ -107,28 +107,28 @@ function texToUnicodeHtml(tex) {
   return out;
 }
 
-// Permanent core initiatives (hardcoded in index.html, mirrored here for terminal.txt)
+// Permanent core initiatives (mirrored from index.html for terminal.txt)
 const INITIATIVES = [
   {
-    title: 'PQCanary',
-    summary: 'Enterprise post-quantum cryptographic (PQC) discovery and remediation platform: CBOM compliance generation (NIST FIPS 203/204/205), Z3 SMT formal verification of constant-time lattice polynomial reduction bounds (KyberSlash side-channel prevention), and automated AST modernization (DOI: 10.5281/zenodo.24527917).',
-    stack: 'Rust, Solid.js, WebAssembly, Z3 SMT Solver, liboqs, Qiskit',
-    github: 'https://github.com/Iqumnov/PQCanary',
-    visit: 'https://pqcanary.iqumnov.com'
+    title: 'Commercial DWH',
+    summary: 'Order-to-cash ETL pipeline & analytical warehouse: TAX-ID entity resolution (18 -> 8 golden customers), SCD Type 2 effective-dated SKU unit costs, live CBR XML FX sync, ClickHouse ReplacingMergeTree + uniqExactState marts, 6 SQL reconciliation checks (< 0.01 RUB drift), 5-tab formula Excel reports (openpyxl), CSV quarantine & idempotent webhook DLQ replay.',
+    stack: 'Python, SQL, PostgreSQL, ClickHouse, FastAPI, httpx, openpyxl, Pandas, Metabase, Prometheus, Docker',
+    github: 'https://github.com/Iqumnov/Commercial-DWH',
+    visit: 'https://commercial-dwh.iqumnov.com'
   },
   {
-    title: 'QIR Reversing',
-    summary: 'LLVM Quantum Intermediate Representation (QIR) reverse engineering & formal verification suite: algebraic commutation deobfuscator (involution collapse & Lie rotation consolidation), 2^N Hilbert space unitary process fidelity verification (F=1.0) with Lean 4 proofs, and native Rizin/Cutter plugins (DOI: 10.5281/zenodo.24528097).',
-    stack: 'Rust (#![deny(unsafe_code)]), LLVM QIR, Lean 4, WebAssembly, Rizin C-ABI, Cutter (PySide), OpenQASM 3.0, MCP',
-    github: 'https://github.com/Iqumnov/Qir-Reversing',
-    visit: 'https://qir-reversing.iqumnov.com'
+    title: 'QueryGate',
+    summary: 'Governed read-only SQL sandbox, hybrid RAG (BM25 + TF-IDF / pgvector RRF) & MCP JSON-RPC 2.0 gateway over Commercial DWH marts and corporate SOPs: 3-role RBAC, static CTE/relation allowlist + sqlite3.set_authorizer, PII redaction before cache/logs/LLM, Redis/KV rate limits, local Ollama / Workers AI adapters & 20/20 golden eval suite.',
+    stack: 'Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), TypeScript, Docker, pytest',
+    github: 'https://github.com/Iqumnov/QueryGate',
+    visit: 'https://querygate.iqumnov.com'
   },
   {
-    title: 'TurtleShell',
-    summary: 'Multi-tenant process isolation, side-channel defense & hardware benchmarking platform for shared quantum clouds: 4-contour physical mitigation (spectral QPU partitioning, compiler bytecode audit, QuTiP-verified laser cooling, telemetric SPC), QIB benchmark suite, and browser-native simulation engine (DOI: 10.5281/zenodo.24528037).',
-    stack: 'Python, FastAPI, QuTiP, Qiskit, TypeScript, React, Vite, NetworkX, Scikit-learn',
-    github: 'https://github.com/Iqumnov/TurtleShell',
-    visit: 'https://turtleshell.iqumnov.com'
+    title: 'Artwork Cropper & Lightroom Suite',
+    summary: 'Client-side perspective scanner & 8-channel color grading web app: OpenCV.js contour detection, pure Canvas 3x3 homography warp, 3x mobile zoom loupe, live RGB/Luma histograms, tone curves, HSL color mixer, and 30-step undo/redo history.',
+    stack: 'TypeScript, React 18, Vite, Tailwind CSS, HTML5 Canvas, WebGL, OpenCV.js',
+    github: 'https://github.com/Iqumnov/artwork-cropper',
+    visit: null
   }
 ];
 
@@ -344,7 +344,6 @@ function parseMarkdownToHtml(md) {
 function generateTerminalFile(initiatives, blogPosts) {
   const socials = [
     { name: 'GitHub',    val: 'https://github.com/Iqumnov' },
-    { name: 'ORCID',     val: 'https://orcid.org/0009-0001-7924-1522' },
     { name: 'Telegram',  val: 'https://t.me/iqumnov' },
     { name: 'Discord',   val: 'https://discord.com/users/1515738859910987959' },
     { name: 'LinkedIn',  val: 'https://www.linkedin.com/in/iqumnov' },
@@ -366,17 +365,18 @@ function generateTerminalFile(initiatives, blogPosts) {
      Read:  curl -sSL https://iqumnov.com/blog/${p.id}.md`).join('\n\n');
 
   const content = `================================================================================
- Matvei Igumnov // Quantum Security & Systems Defense
+ Matvei Igumnov // Data, Backend & Applied AI Engineering
  Web: https://iqumnov.com | Email: matvei@iqumnov.com
 ================================================================================
 
 ⌍ Overview ⌎
-Quantum Security, Cryptographic Engineering, and Low-Level Systems Defense.
-Developing static verification tooling, kernel-level telemetry, and post-quantum
-cryptographic (PQC) architectures.
+Data, Backend & Applied AI Engineering. Building order-to-cash ETL warehouses
+(PostgreSQL / ClickHouse), Python/FastAPI backend services, governed SQL/RAG
+gateways with MCP tool calling, and automated financial reporting.
 
-• Education: B.S. in Information Security (2023–2027)
-• Co-founder & curator at Our Dynasty Art (https://ourdynasty.art) — gallery & collection spanning five generations of family artists.
+• Experience: 2+ yrs at MADI grupp (Oct 2024 – Nov 2026) — Junior Developer & Data Analyst -> Software / Data Automation Engineer.
+• Education: B.S. in Information Security (2023–2027), Moscow Polytechnic University.
+• Co-founder & curator at Our Dynasty Art — family art archive & collection spanning five generations.
 
 ⌍ Network & Socials ⌎
 ${socialsText}
@@ -385,28 +385,21 @@ ${socialsText}
 ${initiativesText}
 
 ⌍ Technical Skills ⌎
-┌── Languages ───────────► Rust • Python • C/C++ • Java • C# • SQL (Postgres) • OpenQASM
-├── Security & Backend ──► Spring Boot • Spring Security • Quarkus • Bouncy Castle (JCA/PQC) • Keycloak • gRPC
-├── Quantum & Formal ────► Qiskit • PennyLane • ETSI GS QKD 014 • Lean 4 • Z3 SMT
-├── Crypto & Compliance ─► liboqs • NIST PQC (FIPS 203/204/205) • PKI / X.509 • PKCS#11 • eBPF • OpenTelemetry • DORA / NIS2
-├── Infra & Cloud ───────► Linux (RHEL/Debian) • Git • Docker • Kubernetes • AWS
-└── Spoken Languages ────► English (Advanced) • French (Learning) • Russian (Native)
+┌── Languages ───────────► Python • SQL (PostgreSQL, ClickHouse) • TypeScript • Bash • C/C++ • Rust • Go
+├── Data & Backend ──────► FastAPI • REST API • ETL / ELT & MDM • SCD Type 2 • openpyxl • Metabase • MCP (JSON-RPC 2.0)
+├── Applied AI & ML ─────► Hybrid RAG (BM25 + Vector RRF) • LLM Multi-Agent Evals • Scikit-learn • Pandas • NumPy • Neo4j
+├── Infra & Cloud ───────► Linux (RHEL/Debian) • Docker / Compose • Git • GitHub Actions • pytest • Redis • Prometheus & Grafana
+└── Spoken Languages ────► English — C2 (Proficient / Advanced, EF SET 83/100) • Russian (Native) • French (A1/A2)
 
 ⌍ Validation & Milestones ⌎
-• eLearnSecurity Certified Web Penetration Tester (eWPT v1.0) | ID: 8017284
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/eWPT_v1.0_Matvei_Igumnov.pdf
-• IBM Qiskit Quantum Excellence Awards | 2026, 2021, 2020
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/IBM_Quantum_Excellence_2026.pdf
+• EF SET English Certificate — 83/100 (C2 Proficient / Advanced)
+  https://cert.efset.org/q37Fn3
+• Neo4j Certified Professional — Neo4j GraphAcademy | ID: 02e29261-cabf-480c-9994-fd6c424819c0
+  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/Neo4j_Certified_Professional_Certificate%20_GraphAcademy.pdf
 • Lomonosov MSU Case-Championship Winner | Medical Analytical Platform
   https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/MSU_Winner_Matvei_Igumnov_Team_1.pdf
-• Womanium Global Quantum Computing Program | Hardware Certificate (MIT, IBM, Princeton)
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/Womanium_Quantum_2022_Matvei_Igumnov.pdf
-• QHack Coding Challenges Certificate | PennyLane / Xanadu
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/QHack_Coding_Challenge_Matvei_Igumnov.pdf
-• QWorld QSilver Diploma | Complex Numbers & Shor's Algorithm | No: QSilver2-50
-  https://github.com/Iqumnov/Iqumnov/blob/main/Certifications/QSilver2021_Matvei_Igumnov.pdf
 
-⌍ Blog ⌎
+⌍ Engineering Notes ⌎
 ${blogText}
 
 ================================================================================
