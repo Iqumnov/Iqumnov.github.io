@@ -345,10 +345,6 @@ function generateTerminalFile(initiatives, blogPosts) {
   const socials = [
     { name: 'GitHub',    val: 'https://github.com/Iqumnov' },
     { name: 'Telegram',  val: 'https://t.me/iqumnov' },
-    { name: 'Discord',   val: 'https://discord.com/users/1515738859910987959' },
-    { name: 'LinkedIn',  val: 'https://www.linkedin.com/in/iqumnov' },
-    { name: 'YouTube',   val: 'https://www.youtube.com/@Iqumnov' },
-    { name: 'Instagram', val: 'https://www.instagram.com/iqumnov' },
     { name: 'Email',     val: 'mailto:matvei@iqumnov.com' }
   ];
 
