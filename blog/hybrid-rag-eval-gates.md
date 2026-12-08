@@ -43,3 +43,4 @@ Deploying inside a 128 MB Cloudflare Worker isolate prevents loading multi-gigab
 ### 3. CI Release Gate (20 Bilingual Golden Cases)
 
 Every prompt change or guardrail edit runs `querygate eval`, verifying both retrieval source citations (`expected_source_substr`) and security blocks (`DROP`, stacked `;`, viewer trying `ops_admin` mutations, RU/EN prompt injections) at **100%** accuracy before merge.
+

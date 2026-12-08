@@ -53,3 +53,4 @@ def _readonly_sqlite_authorizer(action: int, arg1: str | None, arg2: str | None,
 ```
 
 Any attempt to execute `ATTACH`, `PRAGMA`, `INSERT`, or invoke allocation functions (`randomblob`, `load_extension`) fails deterministically at prepare time before any rows are touched.
+

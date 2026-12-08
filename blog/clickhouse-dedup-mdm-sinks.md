@@ -41,3 +41,4 @@ ORDER BY (order_month, region, therapy_line);
 ```
 
 Downstream plan-vs-actual variance queries then agree across SQLite, PostgreSQL, Excel formulas, and ClickHouse within `< 0.01 RUB`.
+
