@@ -667,7 +667,7 @@
               </div>
             </div>
             <div class="initiative-desc" id="desc-querygate">Governed read-only SQL sandbox, hybrid RAG (BM25 + TF-IDF / pgvector RRF) &amp; MCP JSON-RPC 2.0 gateway over Commercial DWH marts and corporate SOPs: 3-role RBAC, static CTE/relation allowlist + sqlite3.set_authorizer, PII redaction before cache/logs/LLM, Redis/KV rate limits, local Ollama / Workers AI adapters &amp; 20/20 golden eval suite.</div>
-            <div class="initiative-stack" id="stack-querygate"><strong>Stack:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), TypeScript, Docker, pytest</div>
+            <div class="initiative-stack" id="stack-querygate"><strong>Stack:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), Cloudflare Workers, Docker, pytest</div>
           </div>
 
           <div class="initiative-card glitch-target">
@@ -1013,7 +1013,7 @@ ORDER BY (order_month, region, therapy_line);
           desc_dwh: "Order-to-cash ETL pipeline & analytical warehouse: TAX-ID (inn_tax_id) entity resolution (18 → 8 golden customers), SCD Type 2 effective-dated SKU unit costs, live CBR XML FX sync, ClickHouse ReplacingMergeTree + uniqExactState marts, 6 SQL reconciliation checks (< 0.01 RUB drift), 5-tab formula Excel reports (openpyxl), CSV quarantine & idempotent webhook DLQ replay.",
           stack_dwh: "<strong>Stack:</strong> Python, SQL, PostgreSQL, ClickHouse, FastAPI, httpx, openpyxl, Pandas, Metabase, Prometheus, Docker",
           desc_querygate: "Governed read-only SQL sandbox, hybrid RAG (BM25 + TF-IDF / pgvector RRF) & MCP JSON-RPC 2.0 gateway over Commercial DWH marts and corporate SOPs: 3-role RBAC, static CTE/relation allowlist + sqlite3.set_authorizer, PII redaction before cache/logs/LLM, Redis/KV rate limits, local Ollama / Workers AI adapters & 20/20 golden eval suite.",
-          stack_querygate: "<strong>Stack:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), TypeScript, Docker, pytest",
+          stack_querygate: "<strong>Stack:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), Cloudflare Workers, Docker, pytest",
           desc_cropper: "Client-side perspective scanner & 8-channel color grading web app: OpenCV.js contour detection, pure Canvas 3x3 homography perspective warp, 3x mobile zoom loupe, live RGB/Luma histograms, tone curves, HSL color mixer, 30-step undo/redo history & local preset storage.",
           stack_cropper: "<strong>Stack:</strong> TypeScript, React 18, Vite, Tailwind CSS, HTML5 Canvas, WebGL, OpenCV.js",
           visit_links: "Visit ↗",
@@ -1047,7 +1047,7 @@ ORDER BY (order_month, region, therapy_line);
           desc_dwh: "Сквозной order-to-cash ETL-конвейер и аналитическое хранилище: дедупликация контрагентов строго по ИНН (inn_tax_id, 18 → 8 записей), история себестоимости SKU (SCD Type 2), живая синхронизация курсов ЦБ РФ, витрины ClickHouse (ReplacingMergeTree + uniqExactState), 6 SQL-сверок (< 0.01 руб.), 5-листовой Excel план-факт (openpyxl), карантин CSV и replay DLQ.",
           stack_dwh: "<strong>Стек:</strong> Python, SQL, PostgreSQL, ClickHouse, FastAPI, httpx, openpyxl, Pandas, Metabase, Prometheus, Docker",
           desc_querygate: "Защищённый SQL-шлюз, гибридный RAG (BM25 + TF-IDF / pgvector RRF) и MCP-сервер (JSON-RPC 2.0) поверх витрин Commercial DWH и регламентов: 3 роли RBAC, статический allowlist CTE/таблиц + sqlite3.set_authorizer, маскирование PII до кэша и LLM, Redis/KV rate-limit, поддержка Ollama и Workers AI + 20/20 golden-проверок.",
-          stack_querygate: "<strong>Стек:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), TypeScript, Docker, pytest",
+          stack_querygate: "<strong>Стек:</strong> Python, FastAPI, Pydantic, httpx, Redis, PostgreSQL (pgvector), MCP (JSON-RPC 2.0), Cloudflare Workers, Docker, pytest",
           desc_cropper: "Клиентский сканер перспективы и 8-канальный цветокорректор в браузере: поиск контуров OpenCV.js, матрица гомографии 3x3 на Canvas, 3x лупа для мобильного касания, живые гистограммы RGB/Luma, тоновые кривые, HSL-микшер и 30 шагов Undo/Redo.",
           stack_cropper: "<strong>Стек:</strong> TypeScript, React 18, Vite, Tailwind CSS, HTML5 Canvas, WebGL, OpenCV.js",
           visit_links: "Демо ↗",
